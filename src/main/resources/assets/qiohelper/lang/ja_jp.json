@@ -1,0 +1,9 @@
+{
+  "qiohelper.sort.creative_tab": "タブ順",
+  "qiohelper.sort.creative_tab.desc": "クリエイティブタブ順（EMI のアイテム一覧と同じ並び）で並べ替え",
+  "qiohelper.configuration.title": "QIO ヘルパー",
+  "qiohelper.configuration.section.client.toml": "QIO ヘルパーの設定",
+  "qiohelper.configuration.section.client.toml.title": "QIO ヘルパーの設定",
+  "qiohelper.configuration.showMarker": "QIO にあるアイテムに枠を付ける",
+  "qiohelper.configuration.markerColor": "枠の色（AARRGGBB）"
+}

@@ -1,0 +1,9 @@
+{
+  "qiohelper.sort.creative_tab": "Tab",
+  "qiohelper.sort.creative_tab.desc": "Sort by creative tab order (same as the EMI item list)",
+  "qiohelper.configuration.title": "QIO Helper",
+  "qiohelper.configuration.section.client.toml": "QIO Helper settings",
+  "qiohelper.configuration.section.client.toml.title": "QIO Helper settings",
+  "qiohelper.configuration.showMarker": "Mark items stored in the QIO",
+  "qiohelper.configuration.markerColor": "Marker color (AARRGGBB)"
+}
