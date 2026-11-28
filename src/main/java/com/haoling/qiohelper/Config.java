@@ -9,6 +9,7 @@ public final class Config {
 
     public static final ModConfigSpec.BooleanValue SHOW_MARKER;
     public static final ModConfigSpec.ConfigValue<String> MARKER_COLOR;
+    public static final ModConfigSpec.BooleanValue EMI_COUNT_QIO;
     public static final ModConfigSpec.ConfigValue<String> FAVORITE_COLOR;
     public static final ModConfigSpec.ConfigValue<List<? extends String>> FAVORITES;
     public static final ModConfigSpec SPEC;
@@ -19,6 +20,8 @@ public final class Config {
               .translation("qiohelper.configuration.showMarker").define("showMarker", true);
         MARKER_COLOR = b.comment("枠の色 (AARRGGBB の 16 進、例: FF55FF55)")
               .translation("qiohelper.configuration.markerColor").define("markerColor", "FF55FF55");
+        EMI_COUNT_QIO = b.comment("QIO を開いているとき、EMI のレシピツリーの「手持ち」に QIO の在庫も含める（false なら手持ちのインベントリだけ）")
+              .translation("qiohelper.configuration.emiCountQio").define("emiCountQio", false);
         FAVORITE_COLOR = b.comment("先頭のお気に入りの枠に重ねる色 (AARRGGBB の 16 進。薄くしたいときはアルファを小さく。例: 40FFD54F)")
               .translation("qiohelper.configuration.favoriteColor").define("favoriteColor", "40FFD54F");
         FAVORITES = b.comment("お気に入りアイテムのレジストリ名（QIO 画面で Alt + 左クリックで追加/解除。手で編集してもよい）")

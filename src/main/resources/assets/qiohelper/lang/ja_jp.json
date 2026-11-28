@@ -8,5 +8,6 @@
   "qiohelper.configuration.markerColor": "枠の色（AARRGGBB）",
   "qiohelper.favorite.added": "お気に入りに追加: %s",
   "qiohelper.favorite.removed": "お気に入りから外しました: %s",
-  "qiohelper.configuration.favoriteColor": "お気に入りの色（AARRGGBB）"
+  "qiohelper.configuration.favoriteColor": "お気に入りの色（AARRGGBB）",
+  "qiohelper.configuration.emiCountQio": "EMI のレシピツリーの手持ちに QIO の在庫も含める"
 }

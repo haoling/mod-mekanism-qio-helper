@@ -8,5 +8,6 @@
   "qiohelper.configuration.markerColor": "Marker color (AARRGGBB)",
   "qiohelper.favorite.added": "Favorite added: %s",
   "qiohelper.favorite.removed": "Favorite removed: %s",
-  "qiohelper.configuration.favoriteColor": "Favorite highlight color (AARRGGBB)"
+  "qiohelper.configuration.favoriteColor": "Favorite highlight color (AARRGGBB)",
+  "qiohelper.configuration.emiCountQio": "Count QIO stock as owned in the EMI recipe tree"
 }
