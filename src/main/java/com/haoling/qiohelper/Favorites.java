@@ -50,6 +50,8 @@ public final class Favorites {
         }
         version++;
         Config.FAVORITES.set(new ArrayList<>(s));
+        // set だけではメモリ上の値が変わるだけでファイルに書かれない
+        Config.FAVORITES.save();
         var player = Minecraft.getInstance().player;
         if (player != null) {
             player.displayClientMessage(Component.translatable(added ? "qiohelper.favorite.added" : "qiohelper.favorite.removed", stack.getHoverName()), true);
