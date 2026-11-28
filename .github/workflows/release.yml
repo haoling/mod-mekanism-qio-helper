@@ -1,13 +1,12 @@
 name: Release
 
+# main への push で v<mod_version> のプレリリースを作り（既にあれば jar を差し替え）、jar を添付する。
+# タグ v* の push や手動実行でも動く。
 on:
   push:
+    branches: [main]
     tags: ['v*']
   workflow_dispatch:
-    inputs:
-      tag:
-        description: 'Release tag (e.g. v1.0.0)'
-        required: true
 
 permissions:
   contents: write
@@ -23,10 +22,13 @@ jobs:
           distribution: 'temurin'
       - uses: gradle/actions/setup-gradle@v4
       - run: ./gradlew build
-      - name: Create release
+      - name: Create or update release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TAG: ${{ github.event.inputs.tag || github.ref_name }}
         run: |
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --generate-notes
+          VERSION=$(grep '^mod_version=' gradle.properties | cut -d= -f2)
+          TAG="v${VERSION}"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "${GITHUB_SHA}" --title "$TAG" --generate-notes --prerelease
+          fi
           gh release upload "$TAG" build/libs/qiohelper-*.jar --clobber
