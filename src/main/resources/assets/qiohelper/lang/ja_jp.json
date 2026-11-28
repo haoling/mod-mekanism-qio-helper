@@ -7,5 +7,6 @@
   "qiohelper.configuration.showMarker": "QIO にあるアイテムに枠を付ける",
   "qiohelper.configuration.markerColor": "枠の色（AARRGGBB）",
   "qiohelper.favorite.added": "お気に入りに追加: %s",
-  "qiohelper.favorite.removed": "お気に入りから外しました: %s"
+  "qiohelper.favorite.removed": "お気に入りから外しました: %s",
+  "qiohelper.configuration.favoriteColor": "お気に入りの色（AARRGGBB）"
 }

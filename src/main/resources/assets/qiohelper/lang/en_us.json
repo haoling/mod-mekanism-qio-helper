@@ -7,5 +7,6 @@
   "qiohelper.configuration.showMarker": "Mark items stored in the QIO",
   "qiohelper.configuration.markerColor": "Marker color (AARRGGBB)",
   "qiohelper.favorite.added": "Favorite added: %s",
-  "qiohelper.favorite.removed": "Favorite removed: %s"
+  "qiohelper.favorite.removed": "Favorite removed: %s",
+  "qiohelper.configuration.favoriteColor": "Favorite highlight color (AARRGGBB)"
 }

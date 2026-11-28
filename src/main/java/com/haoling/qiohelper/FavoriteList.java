@@ -16,6 +16,7 @@ public final class FavoriteList {
     private static int lastVersion = -1;
     private static long lastBuild;
     private static List<IScrollableSlot> lastResult;
+    private static int lastFavCount;
 
     public static List<IScrollableSlot> decorate(List<IScrollableSlot> base) {
         if (base.isEmpty() || Favorites.isEmpty()) {
@@ -32,6 +33,7 @@ public final class FavoriteList {
                 favs.add(slot);
             }
         }
+        lastFavCount = favs.size();
         if (favs.isEmpty()) {
             lastResult = base;
         } else {
@@ -45,5 +47,10 @@ public final class FavoriteList {
         lastVersion = Favorites.version();
         lastBuild = now;
         return lastResult;
+    }
+
+    /** この一覧の先頭に並んでいるお気に入りの数（お気に入りを足していない一覧なら 0）。 */
+    public static int favoriteCount(List<IScrollableSlot> list) {
+        return list == lastResult && list != lastBase ? lastFavCount : 0;
     }
 }
