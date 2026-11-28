@@ -13,7 +13,6 @@ import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.client.event.ContainerScreenEvent;
-import net.neoforged.neoforge.client.event.ScreenEvent;
 
 /** QIO のビューアを開いているとき、手元インベントリのうち QIO に在庫があるアイテムのスロットに枠を描く。 */
 public final class StockMarker {
@@ -49,19 +48,6 @@ public final class StockMarker {
             }
         }
         g.pose().popPose();
-    }
-
-    /** QIO 画面で、手元インベントリのアイテムを Alt + 左クリックしたらお気に入りを切り替える。 */
-    @SubscribeEvent
-    public static void onClick(ScreenEvent.MouseButtonPressed.Pre event) {
-        if (event.getButton() == 0 && net.minecraft.client.gui.screens.Screen.hasAltDown()
-              && event.getScreen() instanceof GuiQIOItemViewer<?> screen) {
-            Slot slot = screen.getSlotUnderMouse();
-            if (slot != null && slot.container instanceof Inventory && slot.hasItem()) {
-                Favorites.toggle(slot.getItem());
-                event.setCanceled(true);
-            }
-        }
     }
 
     private static void refresh(QIOItemViewerContainer menu) {
