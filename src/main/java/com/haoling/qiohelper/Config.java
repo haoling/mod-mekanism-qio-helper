@@ -1,5 +1,6 @@
 package com.haoling.qiohelper;
 
+import java.util.List;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 public final class Config {
@@ -8,6 +9,7 @@ public final class Config {
 
     public static final ModConfigSpec.BooleanValue SHOW_MARKER;
     public static final ModConfigSpec.ConfigValue<String> MARKER_COLOR;
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FAVORITES;
     public static final ModConfigSpec SPEC;
 
     static {
@@ -16,6 +18,8 @@ public final class Config {
               .translation("qiohelper.configuration.showMarker").define("showMarker", true);
         MARKER_COLOR = b.comment("枠の色 (AARRGGBB の 16 進、例: FF55FF55)")
               .translation("qiohelper.configuration.markerColor").define("markerColor", "FF55FF55");
+        FAVORITES = b.comment("お気に入りアイテムのレジストリ名（QIO 画面で Alt + 左クリックで追加/解除。手で編集してもよい）")
+              .defineListAllowEmpty("favorites", List::of, () -> "minecraft:stone", o -> o instanceof String);
         SPEC = b.build();
     }
 

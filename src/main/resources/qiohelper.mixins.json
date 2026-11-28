@@ -6,7 +6,8 @@
   "plugin": "com.haoling.qiohelper.mixin.QioSortMixinPlugin",
   "mixins": [
     "ListSortTypeMixin",
-    "QIOItemViewerContainerAccessor"
+    "QIOItemViewerContainerAccessor",
+    "QIOItemViewerContainerMixin"
   ],
   "injectors": {
     "defaultRequire": 0

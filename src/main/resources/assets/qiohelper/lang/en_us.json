@@ -5,5 +5,7 @@
   "qiohelper.configuration.section.client.toml": "QIO Helper settings",
   "qiohelper.configuration.section.client.toml.title": "QIO Helper settings",
   "qiohelper.configuration.showMarker": "Mark items stored in the QIO",
-  "qiohelper.configuration.markerColor": "Marker color (AARRGGBB)"
+  "qiohelper.configuration.markerColor": "Marker color (AARRGGBB)",
+  "qiohelper.favorite.added": "Favorite added: %s",
+  "qiohelper.favorite.removed": "Favorite removed: %s"
 }
