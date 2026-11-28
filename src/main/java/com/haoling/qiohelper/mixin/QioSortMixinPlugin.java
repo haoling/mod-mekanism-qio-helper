@@ -37,7 +37,12 @@ public class QioSortMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-        return true;
+        // GITHUB_MODS 経由でサーバーにも jar が入るため、専用サーバーでは何もしない（判定できない場合は適用する）
+        try {
+            return net.neoforged.fml.loading.FMLEnvironment.dist != net.neoforged.api.distmarker.Dist.DEDICATED_SERVER;
+        } catch (Throwable t) {
+            return true;
+        }
     }
 
     @Override
