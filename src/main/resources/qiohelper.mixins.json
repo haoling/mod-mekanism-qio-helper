@@ -9,7 +9,8 @@
     "QIOItemViewerContainerAccessor",
     "QIOItemViewerContainerMixin",
     "GuiSlotScrollMixin",
-    "EmiQioInventoryMixin"
+    "EmiQioInventoryMixin",
+    "EmiTreeCostMixin"
   ],
   "injectors": {
     "defaultRequire": 0
